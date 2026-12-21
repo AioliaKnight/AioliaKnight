@@ -17,6 +17,7 @@
 | Project | Description | Tech Stack | Live |
 | :--- | :--- | :--- | :--- |
 | **[GENSHU · 玄樞](https://github.com/AioliaKnight/GENSHU)** | 天文實算 × 東西十脈自我覺察商業化 PWA 平台（**695+ commits**、108 座古典原典、20 卷模組、獨立 `/tarot-app` 子品牌與 78 張靜態牌典頁、SSOT SEO/GEO `llms.txt`、自動化品質稽核） | Next.js 16 · React 19 · TypeScript · Supabase · Three.js · Framer Motion 15 | [genshu.app](https://www.genshu.app/) |
+| **[Aidea:Med 醫療行銷顧問](https://www.aideamed.com/)** | 醫療行銷顧問商業官網與 SEO 內容矩陣（37 個索引頁面、**25 篇深度 SEO 專欄＋1 篇專題新聞**、多搜尋引擎驗證與 GA4 追蹤） | Next.js (App Router) · PWA · Technical SEO · GA4 | [aideamed.com](https://www.aideamed.com/) |
 | **[阿福醫師 drfuku](https://github.com/AioliaKnight/drfuku)** | 大腸直腸外科專業醫療品牌與 SEO 內容站（21 篇型別安全衛教文章管線、JSON-LD 結構化資料、動態 OG 圖、PWA 與手機端預約轉換列） | Next.js 16 · React 19 · Velite MDX · Zod · Tailwind v4 | [drfuku.com](https://drfuku.com/) |
 | **[FixMaster 維修大師](https://github.com/AioliaKnight/FixMaster)** | 士林 Apple IRP 認證 iPhone 維修高轉換官網（互動式維修估價器 `RepairCalculator`、Local SEO、評價信任模組與轉換追蹤） | Next.js 16 · React 19 · Tailwind v4 · Framer Motion | [fix-master.vercel.app](https://fix-master.vercel.app/) |
 | **[TopBana AI](https://github.com/AioliaKnight/banana_test)** | 多模態 AI 蔬果影像量測與分享平台（`/api/analyze` 辨識流程與前端 Canvas 結果圖即時合成） | Next.js · Google Cloud Vision · Gemini API · Canvas | [Live Demo](https://banana-test-two.vercel.app/) |
