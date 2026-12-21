@@ -1,10 +1,10 @@
 # Hi, I'm Leo Lee (李品憲) 👋
 
-**Senior Digital Marketing & Brand Strategy Consultant × Full-Stack AI & MarTech Builder**  
+**Digital Marketing Consultant × AI Workflow & Business Model Builder**  
 *Taipei / Taoyuan, Taiwan*
 
-> 「以工程級數據思維解構市場痛點，用顧問級全漏斗策略與全端系統驅動品牌增長。」  
-> Bridging business strategy (Fu Jen BBA) & engineering logic (Yuan Ze ME) — shipping full-funnel growth systems, SEO/GEO content engines, B2B CRMs, and multimodal AI products from 0 to 1.
+> 「把行銷問題看清楚，把商業模式與 AI 應用一步步做出來。」  
+> Bridging business strategy (Fu Jen BBA) & engineering logic (Yuan Ze ME) — building practical marketing systems, SEO/GEO content engines, internal CRMs, and deterministic/AI-ready web products.
 
 [![Website](https://img.shields.io/badge/Website-marketmaven.tw-3A6D66?style=flat-square)](https://www.marketmaven.tw/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-leo--lee-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/leo-lee-5472699b/)
@@ -38,7 +38,7 @@
 
 - **Frontend & Product**：Next.js (App Router), React 19, TypeScript, Tailwind CSS v4, Vite, Zustand, TanStack Query, Framer Motion, Three.js, PWA
 - **Backend, Data & AI**：Supabase (Auth / PostgreSQL / RLS), Prisma ORM, Zod, Velite MDX, Google Cloud Vision, Gemini API, LLM / ComfyUI Workflows, Python Risk Engine
-- **Growth, MarTech & SEO/GEO**：GA4, GTM, Server-side CAPI, Meta / Google / TikTok / LINE LAP, CRO, Local SEO, JSON-LD, GEO (`llms.txt`), AutoTurn Ad Optimization (NT$800M+ ad spend managed/optimized)
+- **Growth, MarTech & SEO/GEO**：GA4, GTM, Server-side CAPI, Meta / Google / TikTok / LINE LAP, CRO, Local SEO, JSON-LD, GEO (`llms.txt`), ad optimization workflow design (AutoTurn)
 
 ---
 
